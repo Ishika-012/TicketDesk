@@ -1,0 +1,85 @@
+.navbar {
+  width: 100%;
+  min-height: 70px;
+  padding: 10px clamp(12px, 4vw, 50px);
+  gap: 12px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-logo {
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.navbar-logo span {
+  color: #16a34a;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 2vw, 30px);
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    padding: 10px 16px;
+  }
+
+  .navbar-links {
+    gap: 10px;
+  }
+
+  .navbar-logo {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-links {
+    gap: 8px;
+  }
+
+  .navbar-notifications-label {
+    display: none;
+  }
+
+  .navbar-notifications-icon {
+    display: inline-block;
+  }
+
+  .navbar-logo {
+    font-size: 19px;
+  }
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.navbar-links a:hover {
+  color: #2563eb;
+}
+
+.register-btn {
+  background-color: #facc15;
+  color: #1f2937 !important;
+  padding: 9px 18px;
+  border-radius: 7px;
+  font-weight: 600 !important;
+}
+
+.register-btn:hover {
+  background-color: #eab308;
+}
