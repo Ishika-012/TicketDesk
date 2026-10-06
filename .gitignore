@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables / secrets
-.env
-.env.*
 !.env.example
 
 # Build output
@@ -21,4 +19,4 @@ pnpm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/
+config.bat

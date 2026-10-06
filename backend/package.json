@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --exec \"node --use-system-ca\" server.js",
-    "start": "node --use-system-ca server.js"
+    "dev": "node init && nodemon --exec \"node --use-system-ca\" server.js",
+    "start": "node init && node --use-system-ca server.js"
   },
   "keywords": [],
   "author": "",
